@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dough Lab -OOP App</title>
+
+    <link rel="stylesheet" href="/style.css">
+    <!--defer makes sure javascript runs after html is parsed /loaded-->
+    <script src="./app.js" defer></script>
+
+</head>
+<body>
+    <header>
+        <h1> &#127838 Dough Lab - Learn OOP the Tasty Way</h1>
+        <p>Creat, Kneed, Rest, Stretch and bake Dough while learning Piller of OOP
+            (Abstraction, Encapsulation, Inheritance and Polymophism)
+        </p>
+    </header>
+    <main>
+    <!--Dough Creation Form-->
+    <section class="form-section">
+   
+    <h2>Creat a new dough</h2>
+    <label>Name:
+        <input type="text" id="doughName">
+    </label>
+    Flour:
+    <label>
+        <select id="flourType">
+            <option value="White Bread">White Bread</option>
+            <option value="Whole Wheat">Whole Wheat</option>
+            <option value="Pizzer">Pizzer</option>
+        </select>
+    </label>
+    <label>
+        Hydration:
+        <input type="number" id="hydration" 
+        min="50" max="90" value="65"/>
+    </label>
+    <label>Dough type:
+        <select  id="doughType">
+            <option value="Dough">Basic dough</option>
+            <option value="Sourdough">Sour Dough</option>
+        </select>
+    </label>
+    <button id="createBtn">Create Dough</button>
+</section>
+<!--Dough display area-->
+<section class="dough-list">
+    <h2>Your doughs </h2>
+    <ul id="doughContainer"></ul>
+</section>
+   <!--Polymorphism demo-->
+   <section class="controls">
+    <button id="bakeAllBtn">Bake All</button>
+    <div id="log"></div>  
+   </section>
+</main>
+</body>
+</html>
